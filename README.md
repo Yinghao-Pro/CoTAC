@@ -112,8 +112,8 @@ cd CoTAC
 
 <table>
 <tr>
-<th width="50%">🦙 LLaVA-OneVision-7B (<code>cotac-llava</code>)</th>
-<th width="50%">🔮 Qwen3-VL-8B (<code>cotac-qwen3</code>)</th>
+<th width="50%"><img src="assets/icon-llava.svg" width="20" height="20" align="absmiddle" alt="LLaVA" />&nbsp; LLaVA-OneVision-7B (<code>cotac-llava</code>)</th>
+<th width="50%"><img src="assets/icon-qwen.svg" width="20" height="20" align="absmiddle" alt="Qwen3-VL" />&nbsp; Qwen3-VL-8B (<code>cotac-qwen3</code>)</th>
 </tr>
 <tr>
 <td valign="top">
