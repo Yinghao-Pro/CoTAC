@@ -1,0 +1,34 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Raw benchmark videos & extra local data artifacts
+# (Lightweight benchmark annotation JSON/parquet files under data/ ARE tracked.)
+data/*/videos/
+data/*/videos_*
+data/*/gop250*
+data/egoschema/egoschema_full_noanswer.json
+data/mvbench/nturgbd_needed.txt
+*.mp4
+*.mkv
+*.webm
+*.avi
+
+# Cached priors, model weights, logs, and eval outputs
+prior_maps/
+logs/
+results/
+cache/
+models/
+
+# Third-party dependency (clone LLaVA-NeXT separately; see README.md)
+LLaVA-NeXT/
+
+# Local editor / OS metadata
+.claude/
+.vscode/
+.DS_Store
+*.log

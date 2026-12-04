@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 40" width="212" height="40" fill="none">
+  <rect x="0" y="8" width="66" height="26" rx="5" fill="#475569"/>
+  <rect x="61" y="8" width="151" height="26" rx="5" fill="#2563EB"/>
+  <rect x="61" y="8" width="6" height="26" fill="#2563EB"/>
+  <text x="32" y="25" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8" fill="#F8FAFC">STAGE 1</text>
+  <text x="137" y="25" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">WHEN TO SAMPLE</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 64" width="218" height="64" fill="none">
+  <title>CoTAC</title>
+  <defs>
+    <linearGradient id="frameGradD" x1="4" y1="8" x2="64" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="coGradD" x1="82" y1="14" x2="152" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="dynGradD" x1="44" y1="14" x2="60" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+    <linearGradient id="statGradD" x1="44" y1="26" x2="60" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="kvGradD" x1="44" y1="38" x2="60" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sleek geometric codec aperture emblem (Dark Mode) -->
+  <path d="M36 9 H18 C11.373 9 6 14.373 6 21 V43 C6 49.627 11.373 55 18 55 H36"
+        stroke="url(#frameGradD)" stroke-width="4.2" stroke-linecap="round"/>
+
+  <!-- Bitstream signal pulse bars -->
+  <rect x="14" y="26" width="4.5" height="12" rx="2.25" fill="#60A5FA"/>
+  <rect x="21.5" y="18" width="4.5" height="28" rx="2.25" fill="#38BDF8"/>
+  <rect x="29" y="23" width="4.5" height="18" rx="2.25" fill="#34D399"/>
+
+  <!-- Forward triage chevron -->
+  <path d="M38.5 27.5 L43 32 L38.5 36.5"
+        stroke="#94A3B8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 3 compressed visual token tiles -->
+  <rect x="47" y="13.5" width="15" height="9.5" rx="3" fill="url(#dynGradD)"/>
+  <rect x="47" y="27.25" width="19" height="9.5" rx="3" fill="url(#statGradD)"/>
+  <rect x="47" y="41" width="13" height="9.5" rx="3" fill="url(#kvGradD)"/>
+
+  <!-- CoTAC bold geometric wordmark (Dark Mode) -->
+  <text x="76" y="47"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="44" font-weight="800" letter-spacing="-1.2">
+    <tspan fill="url(#coGradD)">Co</tspan><tspan fill="#F8FAFC">TAC</tspan>
+  </text>
+</svg>
